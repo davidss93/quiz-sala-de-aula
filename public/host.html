@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel do Professor · Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="brand" style="padding:16px 0 0 20px; align-self:flex-start;">
+  <span>Quiz</span><span class="dot">●</span><span>Painel do Professor</span>
+</div>
+
+<!-- ===================== TELA 1: CRIAR SALA ===================== -->
+<section id="screen-create" class="screen">
+  <div class="card stack">
+    <h1 class="display" style="font-size:1.8rem;">Nova partida</h1>
+    <p class="muted">Crie a sala e projete o PIN para a turma.</p>
+    <button id="btn-create" class="btn">Criar sala</button>
+  </div>
+</section>
+
+<!-- ===================== TELA 2: LOBBY ===================== -->
+<section id="screen-lobby" class="screen hidden">
+  <span class="muted">PIN da sala — peça para os alunos entrarem em <strong>seu-endereço/</strong></span>
+  <div class="pin-display" id="lobby-pin">------</div>
+  <div class="row">
+    <span class="counter-badge" id="lobby-count">0</span>
+    <span class="muted">/ 50 jogadores conectados</span>
+  </div>
+  <div class="player-chip-grid" id="lobby-players"></div>
+  <button id="btn-start" class="btn" disabled>Iniciar jogo</button>
+  <p class="muted" id="lobby-hint">Aguardando pelo menos 1 jogador…</p>
+</section>
+
+<!-- ===================== TELA 3: PERGUNTA ===================== -->
+<section id="screen-question" class="screen hidden">
+  <div class="question-header">
+    <span class="muted" id="q-progress"></span>
+    <div class="timer-ring" id="q-timer">--</div>
+    <span class="muted" id="q-answered-count">0 respostas</span>
+  </div>
+  <h2 class="question-text" id="q-text"></h2>
+  <div class="options-grid" id="q-options"></div>
+</section>
+
+<!-- ===================== TELA 4: RESULTADOS DA PERGUNTA ===================== -->
+<section id="screen-results" class="screen hidden">
+  <h2 class="display" style="font-size:1.6rem;">Resultado da pergunta</h2>
+  <p class="muted" id="results-correct-label"></p>
+  <div class="results-bars" id="results-bars"></div>
+  <h3 class="display" style="margin-top:10px;">Top 5</h3>
+  <ol class="leaderboard-list" id="results-leaderboard"></ol>
+  <button id="btn-next" class="btn">Próxima pergunta</button>
+</section>
+
+<!-- ===================== TELA 5: PÓDIO FINAL ===================== -->
+<section id="screen-podium" class="screen hidden">
+  <h1 class="display">Pódio final 🏆</h1>
+  <div class="podium" id="podium"></div>
+  <button id="btn-restart" class="btn secondary">Criar nova sala</button>
+</section>
+
+<footer class="tag">Painel do professor · controla o ritmo da partida</footer>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="shapes.js"></script>
+<script src="host.js"></script>
+</body>
+</html>

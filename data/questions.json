@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "question": "Como é chamado o período em que os seres humanos ainda não conheciam a escrita?",
+    "options": ["Idade Média", "Pré-História", "Antiguidade", "Idade Moderna"],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 2,
+    "question": "Qual desses materiais os primeiros seres humanos usavam para fazer ferramentas?",
+    "options": ["Plástico", "Pedra", "Aço", "Vidro"],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 3,
+    "question": "O que marca a passagem do Paleolítico para o Neolítico?",
+    "options": [
+      "A invenção da roda apenas",
+      "O início da agricultura e da vida em vilarejos",
+      "A criação da escrita",
+      "A descoberta do fogo"
+    ],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 4,
+    "question": "O rio Nilo era essencial para a vida de qual civilização antiga?",
+    "options": ["Egito Antigo", "Grécia Antiga", "Roma Antiga", "Império Inca"],
+    "correct": 0,
+    "timeLimit": 18
+  },
+  {
+    "id": 5,
+    "question": "Como eram chamados os grandes túmulos construídos para os faraós no Egito?",
+    "options": ["Coliseus", "Pirâmides", "Templos gregos", "Castelos"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 6,
+    "question": "A Mesopotâmia se desenvolveu entre quais dois rios?",
+    "options": [
+      "Tigre e Eufrates",
+      "Nilo e Amazonas",
+      "Tejo e Douro",
+      "Ganges e Indo"
+    ],
+    "correct": 0,
+    "timeLimit": 20
+  },
+  {
+    "id": 7,
+    "question": "Qual foi uma das primeiras formas de escrita da história, criada pelos sumérios?",
+    "options": ["Alfabeto latino", "Escrita cuneiforme", "Hieróglifos", "Braille"],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 8,
+    "question": "Na Grécia Antiga, o que eram as 'polis'?",
+    "options": ["Deuses gregos", "Cidades-estado", "Tipos de navio", "Competições esportivas"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 9,
+    "question": "Qual cidade grega é considerada o berço da democracia?",
+    "options": ["Esparta", "Atenas", "Troia", "Corinto"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 10,
+    "question": "Os Jogos Olímpicos surgiram originalmente em qual civilização?",
+    "options": ["Egípcia", "Romana", "Grega", "Fenícia"],
+    "correct": 2,
+    "timeLimit": 18
+  },
+  {
+    "id": 11,
+    "question": "Qual era a capital do Império Romano?",
+    "options": ["Atenas", "Cartago", "Roma", "Alexandria"],
+    "correct": 2,
+    "timeLimit": 15
+  },
+  {
+    "id": 12,
+    "question": "Como eram chamados os lutadores que se enfrentavam no Coliseu romano?",
+    "options": ["Legionários", "Gladiadores", "Senadores", "Centuriões"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 13,
+    "question": "O que caracterizava o sistema feudal na Idade Média?",
+    "options": [
+      "Troca de terras por serviços e proteção entre senhores e servos",
+      "Eleições democráticas para escolher o rei",
+      "Ausência total de agricultura",
+      "Uso exclusivo de dinheiro digital"
+    ],
+    "correct": 0,
+    "timeLimit": 22
+  },
+  {
+    "id": 14,
+    "question": "Como eram chamadas as construções fortificadas onde viviam os senhores feudais?",
+    "options": ["Pirâmides", "Castelos", "Templos", "Anfiteatros"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 15,
+    "question": "As Grandes Navegações, iniciadas no século XV, tinham como um dos objetivos principais:",
+    "options": [
+      "Encontrar novas rotas comerciais para as especiarias",
+      "Explorar o espaço",
+      "Construir estradas de ferro",
+      "Fundar universidades na Europa"
+    ],
+    "correct": 0,
+    "timeLimit": 22
+  },
+  {
+    "id": 16,
+    "question": "Qual país foi o responsável pela expedição que chegou ao território que hoje é o Brasil, em 1500?",
+    "options": ["Espanha", "Portugal", "França", "Holanda"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 17,
+    "question": "Quem comandou a expedição portuguesa que chegou ao Brasil em 1500?",
+    "options": ["Vasco da Gama", "Pedro Álvares Cabral", "Fernão de Magalhães", "Cristóvão Colombo"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 18,
+    "question": "Quais povos já viviam no território brasileiro antes da chegada dos portugueses?",
+    "options": ["Os romanos", "Os povos indígenas", "Os vikings", "Os egípcios"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 19,
+    "question": "Como Portugal dividiu inicialmente o território brasileiro para colonizá-lo?",
+    "options": ["Em estados", "Em capitanias hereditárias", "Em municípios", "Em condomínios"],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 20,
+    "question": "Qual produto agrícola foi a base da economia do Brasil colonial no século XVI?",
+    "options": ["Café", "Cana-de-açúcar", "Soja", "Algodão"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 21,
+    "question": "Durante o período colonial, muitas pessoas foram trazidas à força da África para o Brasil para:",
+    "options": [
+      "Estudar nas universidades portuguesas",
+      "Trabalhar como escravizadas",
+      "Governar as capitanias",
+      "Fundar igrejas"
+    ],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 22,
+    "question": "O que foi o Quilombo dos Palmares?",
+    "options": [
+      "Uma capitania hereditária",
+      "Uma comunidade formada por pessoas negras que fugiram da escravidão",
+      "Uma cidade portuguesa",
+      "Um tipo de navio usado nas navegações"
+    ],
+    "correct": 1,
+    "timeLimit": 22
+  },
+  {
+    "id": 23,
+    "question": "Quem foi Zumbi dos Palmares?",
+    "options": [
+      "Um rei português",
+      "Um importante líder do Quilombo dos Palmares",
+      "Um navegador espanhol",
+      "Um imperador romano"
+    ],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 24,
+    "question": "No século XVIII, qual descoberta impulsionou a economia da região de Minas Gerais?",
+    "options": ["Petróleo", "Ouro", "Ferro", "Carvão"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 25,
+    "question": "Em que ano o Brasil se tornou independente de Portugal?",
+    "options": ["1808", "1822", "1889", "1500"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 26,
+    "question": "Quem proclamou a Independência do Brasil, em 1822?",
+    "options": ["Dom João VI", "Dom Pedro I", "Dom Pedro II", "Getúlio Vargas"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 27,
+    "question": "Depois da Independência, que forma de governo o Brasil adotou, com um imperador no poder?",
+    "options": ["República", "Monarquia (Império)", "Ditadura militar", "Confederação"],
+    "correct": 1,
+    "timeLimit": 20
+  },
+  {
+    "id": 28,
+    "question": "Em que ano foi assinada a Lei Áurea, que aboliu a escravidão no Brasil?",
+    "options": ["1822", "1850", "1888", "1900"],
+    "correct": 2,
+    "timeLimit": 18
+  },
+  {
+    "id": 29,
+    "question": "Quem assinou a Lei Áurea?",
+    "options": ["Dom Pedro I", "Princesa Isabel", "Tiradentes", "Deodoro da Fonseca"],
+    "correct": 1,
+    "timeLimit": 18
+  },
+  {
+    "id": 30,
+    "question": "Em que ano foi Proclamada a República no Brasil?",
+    "options": ["1822", "1888", "1889", "1930"],
+    "correct": 2,
+    "timeLimit": 18
+  },
+  {
+    "id": 31,
+    "question": "Quem liderou o golpe militar que proclamou a República em 1889?",
+    "options": ["Marechal Deodoro da Fonseca", "Dom Pedro II", "Zumbi dos Palmares", "Tiradentes"],
+    "correct": 0,
+    "timeLimit": 20
+  },
+  {
+    "id": 32,
+    "question": "Tiradentes é lembrado na história do Brasil por ter participado de qual movimento?",
+    "options": [
+      "A Inconfidência Mineira, contra o domínio português",
+      "A Proclamação da República",
+      "A chegada da Família Real ao Brasil",
+      "A criação das capitanias hereditárias"
+    ],
+    "correct": 0,
+    "timeLimit": 22
+  }
+]

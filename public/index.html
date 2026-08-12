@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Entrar no Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="brand" style="padding:16px 0 0 20px; align-self:flex-start;">
+  <span>Quiz</span><span class="dot">●</span><span>Sala</span>
+</div>
+
+<!-- ===================== TELA 1: ENTRAR ===================== -->
+<section id="screen-join" class="screen">
+  <div class="card stack">
+    <h1 class="display" style="font-size:1.8rem;">Entrar na partida</h1>
+    <p class="muted">Peça o PIN para o(a) professor(a) e digite seu nome.</p>
+    <input id="input-pin" type="text" inputmode="numeric" maxlength="6" placeholder="PIN da sala" autocomplete="off">
+    <input id="input-name" type="text" maxlength="20" placeholder="Seu nome" autocomplete="off">
+    <button id="btn-join" class="btn">Entrar</button>
+    <p id="join-error" class="error-msg"></p>
+  </div>
+</section>
+
+<!-- ===================== TELA 2: LOBBY / ESPERA ===================== -->
+<section id="screen-waiting" class="screen hidden">
+  <div class="stack">
+    <div class="timer-ring" style="border-color: var(--accent); animation: spin 2s linear infinite;">✓</div>
+    <h2 class="display">Você está dentro!</h2>
+    <p class="muted" id="waiting-name-msg"></p>
+    <p class="muted">Aguardando o(a) professor(a) iniciar a partida…</p>
+  </div>
+</section>
+
+<!-- ===================== TELA 3: PERGUNTA ATIVA (aguardando alunos verem no telão) ===================== -->
+<section id="screen-question" class="screen hidden">
+  <div class="row" style="justify-content:space-between; width:100%; max-width:480px;">
+    <span class="muted" id="q-progress"></span>
+    <div class="timer-ring" id="q-timer">--</div>
+  </div>
+  <p class="muted">Olhe para a tela do professor e toque na cor/forma certa</p>
+  <div class="answer-grid" id="answer-grid">
+    <button class="answer-btn" data-opt="0" aria-label="Triângulo vermelho"></button>
+    <button class="answer-btn" data-opt="1" aria-label="Losango azul"></button>
+    <button class="answer-btn" data-opt="2" aria-label="Círculo amarelo"></button>
+    <button class="answer-btn" data-opt="3" aria-label="Quadrado verde"></button>
+  </div>
+</section>
+
+<!-- ===================== TELA 4: RESPOSTA REGISTRADA (aguardando tempo acabar) ===================== -->
+<section id="screen-answered" class="screen hidden">
+  <div class="stack">
+    <h2 class="display">Resposta registrada!</h2>
+    <p class="muted">Aguardando o fim do tempo…</p>
+  </div>
+</section>
+
+<!-- ===================== TELA 5: FEEDBACK (acertou/errou) ===================== -->
+<section id="screen-feedback" class="screen hidden">
+  <div class="feedback-box stack" id="feedback-box">
+    <h1 class="display" id="feedback-title" style="font-size:2.2rem;"></h1>
+    <p class="display" id="feedback-points" style="font-size:1.4rem; color:var(--accent);"></p>
+    <p class="muted" id="feedback-total"></p>
+  </div>
+</section>
+
+<!-- ===================== TELA 6: FIM DE JOGO ===================== -->
+<section id="screen-end" class="screen hidden">
+  <div class="stack">
+    <h1 class="display">Fim de jogo! 🎉</h1>
+    <p class="display" id="end-rank" style="font-size:1.6rem; color:var(--accent);"></p>
+    <p class="muted" id="end-score"></p>
+  </div>
+</section>
+
+<!-- ===================== ERRO DE CONEXÃO ===================== -->
+<section id="screen-disconnected" class="screen hidden">
+  <div class="stack">
+    <h2 class="display">Conexão perdida</h2>
+    <p class="muted">Tentando reconectar automaticamente…</p>
+  </div>
+</section>
+
+<footer class="tag">Feito para sala de aula · até 50 jogadores por sala</footer>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="shapes.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
