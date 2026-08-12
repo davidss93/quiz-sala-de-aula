@@ -3,6 +3,12 @@
 Jogo de perguntas e respostas em tempo real, feito com Node.js + Express + Socket.io.
 Estado 100% em memória — sem banco de dados. Suporta até 50 jogadores por sala.
 
+## Capturas de tela
+
+| Tela do professor (projetor) | Tela do aluno (celular) |
+|---|---|
+| ![Tela de pergunta no painel do professor, com enunciado, alternativas e cronômetro](screenshots/pergunta-professor.png) | ![Tela de resposta do aluno, com apenas 4 botões coloridos sem texto](screenshots/pergunta-aluno.png) |
+
 ## Como rodar
 
 ```bash
